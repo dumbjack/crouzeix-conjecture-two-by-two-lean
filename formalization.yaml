@@ -1,0 +1,23 @@
+schema_version: "0.4"
+title: "Crouzeix's Conjecture for 2x2 Matrices (Crouzeix 2004)"
+description: >
+  Lean 4 formalization by Gemini Neon of Crouzeix's 2004 theorem that the numerical
+  range of every 2x2 complex matrix is a 2-spectral set
+  (CrouzeixConjecture.crouzeix_conjecture.variants.two_by_two from
+  google-deepmind/formal-conjectures).
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/Wikipedia/CrouzeixConjecture.lean"
+  theorem: "CrouzeixConjecture.crouzeix_conjecture.variants.two_by_two"
+references:
+  - "M. Crouzeix, Bounds for analytical functions of matrices, Integral Equations Operator Theory 48 (2004), 461–477."
+  - "G. Szegő, Conformal mapping of the interior of an ellipse onto a circle, Amer. Math. Monthly 57 (1950), 474–478."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"

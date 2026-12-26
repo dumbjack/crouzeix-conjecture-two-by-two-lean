@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CrouzeixConjecture.crouzeix_conjecture.variants.two_by_two"
+  ],
+  "enable_nanoda": false
+}
